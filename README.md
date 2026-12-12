@@ -143,6 +143,7 @@ The lists below contain all the official Prometheus exporters that are maintaine
 
 ### Miscellaneous
 - [Blackbox](https://github.com/prometheus/blackbox_exporter) - The Blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
+- [duplicati-exporter](https://github.com/timo-reymann/duplicati-exporter) - Exports Duplicati backup health, schedule, storage and fileset metrics from the Duplicati Server API.
 
 ## Alertmanager
 - [Monitoring mixins](https://monitoring.mixins.dev) - Community managed bundles of alerts, recording rules, and Grafana dashboards.
